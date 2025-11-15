@@ -1,0 +1,16 @@
+{
+  "name": "university-adult-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new:post": "node scripts/new-post.js",
+    "build": "node scripts/build.js",
+    "check:sensitive": "node scripts/check-sensitive.js",
+    "prepare:sitemap": "node scripts/build.js --sitemap-only"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^9.1.6"
+  }
+}
