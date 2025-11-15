@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>年齡確認 | 成人內容提示</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    body{font-family:system-ui,Arial,sans-serif;background:#111;color:#eee;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;padding:2rem;}
+    .panel{max-width:520px;background:#1e1e1e;border:1px solid #333;padding:2rem;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.4);} 
+    h1{font-size:1.4rem;margin:0 0 1rem;} p{line-height:1.5;margin:.75rem 0;} button{cursor:pointer;font-size:1rem;border:none;padding:.9rem 1.2rem;margin:.5rem 0;border-radius:8px;width:100%;font-weight:600;}
+    .ok{background:#3b82f6;color:#fff;} .leave{background:#374151;color:#eee;} .ok:hover{background:#2563eb;} .leave:hover{background:#4b5563;}
+    small{display:block;opacity:.65;margin-top:1rem;font-size:.75rem;}
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1>⚠️ 進入前年齡確認</h1>
+    <p>本區僅提供<strong>年滿 18 歲之自願成年人</strong>瀏覽。內容不包含未成年、強迫、暴力或違法行為描述。若你未滿 18 歲請離開。</p>
+    <p>點選「我已年滿 18 歲」代表你同意僅在合法與自願前提下閱覽，並遵守使用條款與隱私政策。</p>
+    <button class="ok" id="enter">我已年滿 18 歲</button>
+    <button class="leave" id="leave">離開</button>
+    <small>年龄權限以瀏覽器本地儲存紀錄。清除瀏覽資料後需重新確認。</small>
+  </div>
+  <script>
+    document.getElementById('enter').onclick = () => { localStorage.setItem('adultAccepted','true'); location.href='index.html'; };
+    document.getElementById('leave').onclick = () => { location.href='https://www.google.com'; };
+  </script>
+</body>
+</html>

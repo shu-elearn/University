@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /age-gate.html
+Sitemap: https://shu-elearn.github.io/University/sitemap.xml
